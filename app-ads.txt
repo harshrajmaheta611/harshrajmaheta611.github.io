@@ -1,5 +1,5 @@
 google.com, pub-2400526342340103, DIRECT, f08c47fec0942fa0
-OWNERDOMAIN= gajjarnirmal418-blip.github.io
+OWNERDOMAIN= harshrajmaheta611.github.io
 MANAGERDOMAIN= anymanager.io 
 anymanager.io, A7475, DIRECT 
 google.com, pub-3389025920703065, RESELLER, f08c47fec0942fa0 
